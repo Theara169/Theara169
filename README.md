@@ -1,4 +1,4 @@
-<!-- <h1 align="center">My Name is Keo Theara</h1>
+ <h1 align="center">My Name is Keo Theara</h1>
 <h3 align="center">Aspiring Backend Developer | AI Systems Engineer | Data Scientist | AI Engineer </h3>
 
 ### About Me
@@ -10,36 +10,10 @@ I'm a **Software Engineer and Data Scientist** focused on backend development, s
 -  **Data Science:** Exploring datasets, performing statistical analysis, and extracting meaningful insights.
 - **Continuous Learning:** Improving my engineering skills through hands-on projects, experimentation, and problem-solving.
 
---- -->
-&#x20;\<div align="center">
 
-# Hi, I'm Theara Keo 👋
 
-### Computer Science Student | Aspiring Backend Developer | Data Science & AI Enthusiast
 
-\<p>   Passionate about Software Engineering, Backend Development, Data Science, and Artificial Intelligence. \</p>
 
-\<p>   Building real-world applications, exploring system architecture, and learning to develop secure, scalable, and reliable software systems. \</p>
-
-\<p>   \<a href="[https://github.com/Theara169](https://github.com/Theara169)">GitHub\</a> •   \<a href="[https://kh.linkedin.com/in/theara-keo-298719447](https://kh.linkedin.com/in/theara-keo-298719447)">LinkedIn\</a> •   \<a href="[https://portfolio-eta-three-e41vj4fm7m.vercel.app/](https://portfolio-eta-three-e41vj4fm7m.vercel.app/)">Portfolio\</a> \</p>
-
-\</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a Computer Science student at the **Cambodia Academy of Digital Technology (CADT)**, passionate about building software and exploring intelligent technologies.
-
-- **Software Engineering:** Clean, maintainable, and scalable applications.
-- **Backend Development:** APIs, backend services, authentication, and database architecture.
-- **Data Science:** Data analysis, statistical methods, and meaningful insights.
-- **Artificial Intelligence:** Machine learning, deep learning, LLMs, and AI-powered applications.
-- **Continuous Learning:** Practical projects, experimentation, and problem-solving.
-
----
-
-## 🛠️ Technical Focus
 
 
 
