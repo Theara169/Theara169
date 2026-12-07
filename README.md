@@ -11,24 +11,36 @@ I'm a **Software Engineer and Data Scientist** focused on backend development, s
 - **Continuous Learning:** Improving my engineering skills through hands-on projects, experimentation, and problem-solving.
 
 --- -->
+&#x20;\<div align="center">
 
-# Hi, I'm Theara Keo
+# Hi, I'm Theara Keo 👋
 
 ### Computer Science Student | Aspiring Backend Developer | Data Science & AI Enthusiast
 
-## About Me
+\<p>   Passionate about Software Engineering, Backend Development, Data Science, and Artificial Intelligence. \</p>
 
-I'm a Computer Science student at the **Cambodia Academy of Digital Technology (CADT)**, passionate about Software Engineering, Backend Development, Data Science, and Artificial Intelligence.
+\<p>   Building real-world applications, exploring system architecture, and learning to develop secure, scalable, and reliable software systems. \</p>
 
-I enjoy building real-world applications, exploring system architecture, and learning how to design secure, scalable, and reliable software systems.
+\<p>   \<a href="[https://github.com/Theara169](https://github.com/Theara169)">GitHub\</a> •   \<a href="[https://kh.linkedin.com/in/theara-keo-298719447](https://kh.linkedin.com/in/theara-keo-298719447)">LinkedIn\</a> •   \<a href="[https://portfolio-eta-three-e41vj4fm7m.vercel.app/](https://portfolio-eta-three-e41vj4fm7m.vercel.app/)">Portfolio\</a> \</p>
 
-- **Software Engineering:** Learning to design clean, maintainable, and scalable applications.
-- **Backend Development:** Building APIs, backend services, authentication systems, and database architectures.
-- **Data Science:** Exploring datasets, performing statistical analysis, and discovering meaningful insights.
-- **Artificial Intelligence:** Exploring machine learning, deep learning, LLMs, and AI-powered applications.
-- **Continuous Learning:** Improving my engineering skills through practical projects, experimentation, and problem-solving.
+\</div>
 
 ---
+
+## 👨‍💻 About Me
+
+I'm a Computer Science student at the **Cambodia Academy of Digital Technology (CADT)**, passionate about building software and exploring intelligent technologies.
+
+- **Software Engineering:** Clean, maintainable, and scalable applications.
+- **Backend Development:** APIs, backend services, authentication, and database architecture.
+- **Data Science:** Data analysis, statistical methods, and meaningful insights.
+- **Artificial Intelligence:** Machine learning, deep learning, LLMs, and AI-powered applications.
+- **Continuous Learning:** Practical projects, experimentation, and problem-solving.
+
+---
+
+## 🛠️ Technical Focus
+
 
 
 
