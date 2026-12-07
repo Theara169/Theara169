@@ -1,4 +1,4 @@
-<h1 align="center">My Name is Keo Theara</h1>
+<!-- <h1 align="center">My Name is Keo Theara</h1>
 <h3 align="center">Aspiring Backend Developer | AI Systems Engineer | Data Scientist | AI Engineer </h3>
 
 ### About Me
@@ -10,7 +10,27 @@ I'm a **Software Engineer and Data Scientist** focused on backend development, s
 -  **Data Science:** Exploring datasets, performing statistical analysis, and extracting meaningful insights.
 - **Continuous Learning:** Improving my engineering skills through hands-on projects, experimentation, and problem-solving.
 
+--- -->
+
+# Hi, I'm Theara Keo
+
+### Computer Science Student | Aspiring Backend Developer | Data Science & AI Enthusiast
+
+## About Me
+
+I'm a Computer Science student at the **Cambodia Academy of Digital Technology (CADT)**, passionate about Software Engineering, Backend Development, Data Science, and Artificial Intelligence.
+
+I enjoy building real-world applications, exploring system architecture, and learning how to design secure, scalable, and reliable software systems.
+
+- **Software Engineering:** Learning to design clean, maintainable, and scalable applications.
+- **Backend Development:** Building APIs, backend services, authentication systems, and database architectures.
+- **Data Science:** Exploring datasets, performing statistical analysis, and discovering meaningful insights.
+- **Artificial Intelligence:** Exploring machine learning, deep learning, LLMs, and AI-powered applications.
+- **Continuous Learning:** Improving my engineering skills through practical projects, experimentation, and problem-solving.
+
 ---
+
+
 
 ### Technical Focus:
 
