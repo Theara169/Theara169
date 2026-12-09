@@ -1,5 +1,5 @@
  <h1 align="center">My Name is Keo Theara</h1>
-<h3 align="center">Aspiring Backend Developer | AI Systems Engineer | Data Scientist | AI Engineer </h3>
+<h3 align="center">Aspiring Full Stack Developer| Data Scientist | AI Engineer </h3>
 
 ### About Me
 
