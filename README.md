@@ -20,9 +20,6 @@ I'm a **Software Engineer and Data Scientist** focused on backend development, s
 
 ### Technical Focus:
 
-
-### Technical Focus
-
 - **Languages:** Python, TypeScript, C++, Java, SQL
 - **Frontend/Mobile:** React, React Native, TypeScript
 - **Backend:** Flask, FastAPI, NestJS, Express.js
